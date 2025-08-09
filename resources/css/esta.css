@@ -1,0 +1,428 @@
+body {
+  margin-top: 4.3%;
+}
+
+.titulo {
+  padding-top: 1%;
+  padding-left: 10%;
+  padding-bottom: 1%;
+  font-size: 22px;
+}
+
+.dropdown {
+  position: absolute;
+  top: 13%; /* Se coloca 20px desde el top */
+  right: 3%; /* Se coloca 20px desde la derecha */
+}
+
+/* Estilo del botón */
+.dropbtn {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 40px;
+  font-size: 20px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Triángulo invertido dentro del botón */
+.triangle {
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 5px solid white;
+  margin-left: 10px;
+}
+
+/* Mostrar el contenido del dropdown */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+
+}
+
+/* Estilo de los enlaces dentro del dropdown */
+.dropdown-content label {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  cursor: pointer;
+  display: block;
+}
+
+/* Cambiar color al pasar el ratón */
+.dropdown-content label:hover {
+  background-color: #ddd;
+}
+
+/* Mostrar el dropdown cuando el botón es presionado */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: #3e8e41;
+}
+
+.dashboard {
+  width: 90%;
+  gap: 2%;
+ display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-left:8% 
+    
+}
+
+.card {
+  flex: 1;
+  height: 80px; /* Ajuste de la altura */
+  border-radius: 10px;
+  color: white;
+  padding: 15px;
+  display: flex;
+  align-items: center; /* Centra los elementos verticalmente */
+  justify-content: space-between; /* Espacio entre los elementos */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card:nth-child(1) {
+  background: linear-gradient(90deg, #24388a, #5a67ad);
+}
+
+.card:nth-child(2) {
+  background: linear-gradient(90deg, #3b9d9c, #4ac5c1);
+}
+
+.card:nth-child(3) {
+  background: linear-gradient(90deg, #3c8c4a, #4ab86e);
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: normal;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Asegura que el texto se apile en dos líneas */
+}
+
+.card .value {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.card .value2 {
+  font-size: 28px;
+  font-weight: bold;
+  display: inline-block; /* Asegura que el valor sea en línea */
+  /* Opcional, para dar un pequeño espacio entre el valor y el signo */
+}
+
+.currency-sign {
+  font-size: 28px; /* Mantenemos el mismo tamaño para el signo de dólar */
+  font-weight: bold;
+  display: inline-block; /* Asegura que esté en la misma línea que el valor */
+  margin-left: 0; /* Eliminamos el margen */
+}
+
+.card .value3 {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+
+h2 {
+  font-size: 25px;
+  text-align: center;
+}
+
+.op {
+  font-size: 17px;
+}
+
+/*contenedores de las graficas y las sucurales*/
+
+.contenedor-principal {
+  width: 90%;
+  gap: 2%;
+ display: flex;
+ 
+  margin-left:8% 
+}
+
+/* Contenedor vertical (primer contenedor) grafica de barras con sucursles*/
+.contenedor-vertical {
+
+  display: flex;
+  width: 70%;
+  flex-direction: column;
+  gap: 2%;
+
+}
+
+.top-sucursales-container {
+  width: 100%;
+  margin-top: 3%;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+ background-color:  #f9f9f9;;
+}
+
+
+
+/* Contenedor horizontal (segundo contenedor) grafica pastel */
+.contenedor-horizontal {
+ 
+  display: flex;
+  flex-direction: row;
+}
+
+.sucursales-list {
+ 
+  height: 211px;
+  /* Altura fija para la lista */
+  overflow-y: scroll;
+  /* Habilita la barra de desplazamiento si es necesario */
+  
+  /* Asegura que la barra de desplazamiento no se sobreponga al contenido */
+}
+
+.sucursal {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.sucursal:last-child {
+  border-bottom: none;
+}
+
+.nombre {
+  margin-left: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.ganancia {
+  margin-right: 10px;
+  font-size: 20px;
+  color: green;
+}
+
+.title-calendar-container {
+ padding-right: 10px;
+  display: flex;
+  justify-content: space-between; /* Alinea el título y el calendario en la misma línea */
+  align-items: center;
+}
+
+
+.calendar-container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.calendar-container input {
+  margin-left: 2%;
+  padding: 5px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.title-container h2{
+ padding-top: 15px;
+ padding-bottom: 15px;
+}
+
+.titulo-prod{
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 2%;
+  margin-bottom: 1%
+  
+}
+
+.contenedor-calendario {
+  margin-left: 52%;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  display: flex; /* Usar flexbox para alinear los inputs */
+  gap: 20px; /* Espacio entre los inputs */
+  align-items: center; /* Alinear verticalmente los elementos */
+  justify-content: center; /* Alinear los elementos al inicio del contenedor */
+  width: 70%; /* Cambiar a un porcentaje para ser más flexible */
+  max-width: 650px; /* Ancho máximo para el contenedor */
+  left: 50%; /* Centra horizontalmente */
+  transform: translateX(-50%); /* Ajusta el centrado */
+  flex-wrap: wrap; /* Permitir que los elementos se ajusten en varias líneas */
+}
+
+label {
+  font-size: 16px; /* Tamaño de la fuente para las etiquetas */
+  color: #333; /* Color de las etiquetas */
+  white-space: nowrap; /* Evitar que el texto se divida en varias líneas */
+}
+
+.contenedor-calendario input[type="date"] {
+  padding: 5px;
+  border: 2px solid ; /* Borde verde */
+  border-radius: 5px;
+  font-size: 16px;
+  width: 100%; /* Cambiar a 100% para que se ajuste al contenedor */
+  max-width: 150px; /* Ancho máximo para los inputs */
+  transition: border-color 0.3s, box-shadow 0.3s; /* Transiciones suaves */
+  outline: none; /* Quitar el contorno por defecto */
+}
+
+.contenedor-calendario input[type="date"]:focus {
+  border-color: #28a745; /* Cambiar el color del borde al enfocar */
+  box-shadow: 0 0 5px rgba(0, 255, 42, 0.5); /* Sombra al enfocar */
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.btn-actualizar {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Espacio entre el icono y el texto */
+  background-color:  #4CAF50; /* Azul */
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  margin-left: auto; /* Lo empuja hacia la derecha */
+}
+
+.btn-actualizar i {
+  transition: color 0.3s;
+}
+
+.btn-actualizar:hover {
+  background-color:#419645; /* Azul más oscuro */
+}
+
+.btn-actualizar:hover i {
+  color: #f8f9fa; /* Un tono más claro en el icono */
+}
+
+
+.boton-modal p {
+color: black;
+font-size: 18px;
+}
+
+
+/*:::Ventana Modal:::*/
+#btn-modal {
+  display: none;
+}
+
+.container-modal {
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: rgba(144, 148, 150, 0.8);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+#btn-modal:checked ~ .container-modal {
+  display: flex;
+}
+
+/* Mostrar modal cuando el checkbox está activado */
+#btn-modal:checked ~ .container-modal {
+  display: flex;
+}
+
+/* Contenido del modal */
+.content-modal {
+  width: 90%;
+  max-width: 800px;
+  height: 70vh; /* Ajuste para que no ocupe toda la pantalla */
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+  position: relative;
+  overflow-y: auto; /* Activa la barra de desplazamiento */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Personalizar barra de desplazamiento en navegadores webkit */
+.content-modal::-webkit-scrollbar {
+  width: 8px;
+}
+
+.content-modal::-webkit-scrollbar-thumb {
+  background: #9b9b9b;
+  border-radius: 4px;
+}
+
+.content-modal::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* Botón de cerrar (X) */
+/* Contenedor del título y la "X" */
+.modal-header {
+  display: flex;
+  justify-content: space-between; /* Espaciado entre título y "X" */
+  align-items: center;
+  justify-content: center; /* Alinea verticalmente */
+  width: 100%; /* Ocupará todo el ancho del modal */
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd; /* Línea separadora opcional */
+}
+
+/* Estilo del título dentro del modal */
+.modal-header p{
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* Botón de cerrar (X) */
+.close-button {
+  position: absolute;
+  top: 22px;
+  right: 20px;
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #dc3545;
+  transition: color 0.3s ease;
+
+  border: none;
+}
+
+.close-button:hover {
+  color: #c82333;
+}
+
+
+
+

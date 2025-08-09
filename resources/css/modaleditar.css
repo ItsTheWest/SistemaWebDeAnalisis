@@ -1,0 +1,143 @@
+/* Ocultar modal por defecto */
+.modal-checkbox {
+    display: none;
+}
+
+/* Contenedor del modal */
+.container-modal-editar {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+/* Mostrar modal cuando el checkbox está marcado */
+.modal-checkbox:checked ~ .container-modal-editar {
+    display: flex;
+}
+
+/* Contenido del modal */
+.content-modal-editar {
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 20px;
+    border-radius: 8px;
+    position: relative;
+}
+
+/* Encabezado del modal */
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+/* Botón de cerrar */
+.close-button {
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #dc3545;
+    transition: color 0.3s ease;
+}
+
+.close-button:hover {
+    color: #c82333;
+}
+
+/* Formulario dentro del modal */
+.formulario-editar label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.formulario-editar input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.guardar-cambios {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.guardar-cambios:hover {
+    background-color: #0056b3;
+}
+
+/* Contenedor de inputs con iconos */
+.input-container {
+    position: relative;
+    width: 100%;
+}
+
+.formulario-editar .input-container input {
+    width: 100%;
+    padding: 10px 10px 10px 35px;
+    border: 2px solid #D1D1D1;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.input-container i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+  
+    font-size: 20px;
+    color: #888;
+    margin-top: 2px;
+}
+
+.formulario-editar .input-container input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px #0056b3;
+}
+
+.formulario-editar .input-container input:focus + i {
+    color: #007bff; /* Verde */ ;
+}
+
+.formulario-editar textarea {
+    width: 100%;
+    height: 40px;
+    padding: 10px 10px 10px 35px;
+    border: 2px solid #D1D1D1;
+    border-radius: 5px;
+    left: 10px;
+    font-size: 14px;
+    resize: none;
+}
+
+.formulario-editar textarea:focus {
+    border-color: #007bff;;
+    outline: none;
+    box-shadow: 0 0 5px #0056b3;
+}
+
+.formulario-editar .input-container textarea:focus + i {
+    color: #007bff; /* Verde */ ;
+}
+
+

@@ -1,0 +1,420 @@
+body {
+    background-color: #f0f3f7;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+body.modal-open {
+    overflow: hidden; /* Desactiva el desplazamiento */
+}
+
+.error-message {
+    color: red;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    text-align: left;
+}
+
+@media screen and (max-width: 768px) {
+    .error-message {
+        font-size: 0.75rem;
+        margin-top: 4px;
+    }
+}
+
+h2{
+    font-size: 32px;
+}
+
+h3 {
+    font-size: 30px;
+    color: #333;
+}
+
+/* Contenedor Principal */
+.main-content {
+    margin-left: 8%; /* Eliminar la margen de la izquierda para centrar */
+    padding: 2%;
+    width: 90%;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+    margin-top: 8%;
+    margin-bottom: 1vh; /* Centrado vertical */
+}
+
+
+
+
+/* Botón Agregar */
+.agregar-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    display: inline-block;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.agregar-button:hover {
+    background-color: #45a049;
+}
+
+
+
+table {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse; /* Unifica los bordes */
+    border: 1px solid #ddd; 
+    
+
+}
+th, td {
+ 
+    padding: 17px 16px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    white-space: normal; /* Aseguramos que el texto se envuelva */
+    max-width: 400px;
+  }
+  
+ th {
+    background-color: #28a745;
+    color: white;
+  }
+  
+   tbody tr:nth-child(even) {
+    background-color: #f0f0f0;
+  }
+  
+
+
+
+
+td a, td button {
+    text-decoration: none;
+    
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Botones de Acción */
+.acciones{
+    gap: 15px;
+    text-align: center;
+}
+
+.edit-button {
+    background-color: #007bff; /* Azul en lugar de rojo */
+    color: white;
+    border: none;
+    font-size: 14px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.edit-button:hover {
+    background-color: #0056b3;
+}
+
+
+.delete-button {
+    background-color: #DC3545; /* Rojo */
+    color: white;
+    border: none;
+    font-size: 14px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+    margin-right: 10px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.delete-button i {
+    margin-right: 5px;
+}
+
+.delete-button:hover {
+    background-color: #b52a37; /* Rojo más oscuro al pasar el cursor */
+}
+
+
+
+.container-modal {
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(144, 148, 150, 0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+#btn-modal:checked ~ .container-modal {
+    display: flex;
+}
+
+.content-modal {
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 4px;
+}
+
+.content-modal h2 {
+    margin-bottom: 15px;
+}
+
+.content-modal p {
+    padding: 15px 0px;
+    border-top: 1px solid #dbdbdb;
+    border-bottom: 1px solid #dbdbdb;
+}
+
+/* Modificación para incluir los dos botones juntos y alineados a la derecha */
+.content-modal .btn-cerrar {
+    display: flex;
+    justify-content: flex-end; /* Alinea los botones a la derecha */
+    gap: 10px; /* Espacio entre los botones */
+}
+
+.content-modal .btn-cerrar label {
+    padding: 7px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 300ms ease;
+    text-align: center;
+}
+
+/* Estilos específicos para los botones */
+.content-modal .btn.eliminar {
+    background-color: #dc3545;
+    color: white;
+    padding: 7px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 300ms ease;
+    text-align: center;
+    border: none;
+    font-size: 15px;
+}
+
+.content-modal .btn.eliminar:hover {
+    background-color: #c82333;
+}
+
+.content-modal .btn.cerrar {
+    background-color: #9b9b9b;
+    color: white;
+}
+
+.content-modal .btn.cerrar:hover {
+    background-color: #afafaf;
+}
+
+.cerrar-modal {
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+@media screen and (max-width:800px) {
+    .content-modal {
+        width: 90%;
+    }
+}
+
+.content-modal-agregar {
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 4px;
+    max-height: 80vh; /* Limitar la altura máxima de la ventana modal */
+    overflow-y: auto; /* Habilitar barra de desplazamiento vertical */
+    overflow-x: hidden; /* Evitar barra de desplazamiento horizontal */
+}
+
+/* Opcional: Estilo para la barra de desplazamiento */
+.content-modal-agregar::-webkit-scrollbar {
+    width: 8px;
+}
+
+.content-modal-agregar::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 4px;
+}
+
+.content-modal-agregar::-webkit-scrollbar-thumb:hover {
+    background-color: #aaa;
+}
+
+.search-bar {
+
+    display: flex;
+    margin-left:73% ;
+    border: 2px solid #ccc;
+    border-radius: 25px;
+    overflow: hidden;
+    background-color: #fff;
+    width: 27%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Input de búsqueda */
+.search-bar input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 10px 8px;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Botón de búsqueda */
+.search-bar button {
+    background-color: #4CAF50;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    color: white;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-bar button:hover {
+    background-color: #55c959;
+}
+
+.conter{
+    display: flex; /* Habilita Flexbox */
+    justify-content: space-between; /* Alinea los elementos horizontalmente */
+    gap: 20px; /* Espacio entre los elementos */
+    padding: 20px;
+}
+
+.content-modal p {
+    text-align: center; /* Centrar el texto */
+    font-size: 18px;
+}
+
+.content-modal h2 {
+    text-align: center; /* Centrar el texto */
+
+}
+
+.combine-button {
+    font-size: 14px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background-color: #f39c1a;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 300ms ease;
+    margin-right: 10px;
+}
+
+.combine-button:hover {
+    background-color: #e68900;
+}
+
+.botones-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content:center; /* Alinea los primeros botones a la izquierda */
+}
+
+.delete-button {
+    margin-left: auto; /* Empuja el botón de eliminar hacia la derecha */
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.search-button {
+    position: relative;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #555;
+    padding: 10px;
+    margin-right: 5px; /* Espacio entre el botón y el input */
+}
+
+.search-button:hover {
+    color: #f3f3f3;
+}
+
+.search-input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.added-label {
+    color: green;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.modal-search-bar {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.modal-search-bar input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+    font-size: 14px;
+}
+
+.modal-search-bar button {
+    padding: 10px 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.modal-search-bar button:hover {
+    background-color: #45a049;
+}

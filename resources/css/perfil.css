@@ -1,0 +1,114 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.profile-container {
+    width: 120%;
+    max-width: 900px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.headerP {
+    background: linear-gradient(135deg, #1c8c55, #63da53);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-size: 25px;
+}
+
+.headerP .change-background {
+    background: #fff;
+    color: #6a5acd;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.profile-content {
+    display: flex;
+    padding: 30px;
+}
+
+.avatar-container {
+    margin-right: 30px;
+    text-align: center;
+}
+
+.avatar-container img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-details {
+    flex: 1;
+}
+
+.profile-details h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.profile-details p {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.social-links {
+    margin-top: 20px;
+}
+
+.social-links a {
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 20px;
+    border-radius: 50%;
+    padding: 10px;
+    display: inline-block;
+}
+
+.social-links .fb {
+    background-color: #3b5998;
+    color: white;
+}
+
+.social-links .tw {
+    background-color: #1da1f2;
+    color: white;
+}
+
+.social-links .ig {
+    background-color: #e4405f;
+    color: white;
+}
+
+.extra-info {
+    font-size: 14px;
+    color: #555;
+    margin-top: 30px;
+}
+
+.extra-info div {
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.extra-info strong {
+    color: #333;
+}

@@ -1,0 +1,283 @@
+body {
+  font-family: Arial, sans-serif;
+  margin-top: 5%;
+  padding: 0;
+  background-color: #f4f4f9;
+}
+
+
+.titulo {
+  padding-top: 1%;
+  padding-left: 10%;
+  padding-bottom: 1%;
+  font-size: 22px;
+}
+
+
+
+.container {
+  width: 75%;
+  margin-left: 15%;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+ 
+}
+
+
+.table-container {
+  margin: 20px auto;
+  overflow-x: auto;
+  width: 85%;
+  border-collapse: collapse; /* Unifica los bordes */
+  border: 1px solid #ddd; 
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.table {
+  width: 100%;
+  
+  border-collapse: collapse;
+}
+
+/* Cambiar el color de las letras de las cabeceras */
+
+
+.table th {
+   background-color: #4CAF50;
+color: white;
+padding: 12px;
+
+}
+.table td {
+  padding: 7px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #f0f0f0;
+}
+
+
+.search-bar {
+  display: flex;
+  margin-left: 34%;
+  border: 2px solid #ccc;
+  border-radius: 25px;
+  overflow: hidden;
+  background-color: #fff;
+  width: 30%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 10px 15px;
+  font-size: 16px;
+  color: #333;
+}
+
+.search-bar button {
+  background-color: #4CAF50;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  color: white;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-bar button:hover {
+  background-color: #55c959;
+}
+
+.conter {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+}
+
+
+
+.table-title {
+  margin-top: 20px;
+  font-size: 2rem;
+  color: black;
+}
+
+
+
+
+/*:::Fin Boton-Modal:::*/
+
+.boton-modal {
+  display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 6px;
+ font-weight: bold;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 300ms ease;
+  gap: 5px;
+}
+
+
+.boton-modal:hover {
+  background-color: #28a745; 
+  /* Color de fondo al hacer hover */
+}
+
+
+.boton-modal i, 
+.boton-modal p {
+  color: #28a745;
+  font-size: 15px;
+}
+.boton-modal:hover i,
+.boton-modal:hover p {
+  color: white; /* Cambia el color del texto y el ícono para mejor contraste */
+}
+
+/*:::Ventana Modal:::*/
+#btn-modal {
+  display: none;
+}
+
+.container-modal {
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: rgba(144, 148, 150, 0.8);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+#btn-modal:checked ~ .container-modal {
+  display: flex;
+}
+
+/* Mostrar modal cuando el checkbox está activado */
+#btn-modal:checked ~ .container-modal {
+  display: flex;
+}
+
+/* Contenido del modal */
+.content-modal {
+  width: 90%;
+  max-width: 700px;
+  height: 70vh; /* Ajuste para que no ocupe toda la pantalla */
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+  position: relative;
+  overflow-y: auto; /* Activa la barra de desplazamiento */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Personalizar barra de desplazamiento en navegadores webkit */
+.content-modal::-webkit-scrollbar {
+  width: 8px;
+}
+
+.content-modal::-webkit-scrollbar-thumb {
+  background: #9b9b9b;
+  border-radius: 4px;
+}
+
+.content-modal::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* Botón de cerrar (X) */
+/* Contenedor del título y la "X" */
+.modal-header {
+  display: flex;
+  justify-content: space-between; /* Espaciado entre título y "X" */
+  align-items: center;
+  justify-content: center; /* Alinea verticalmente */
+  width: 100%; /* Ocupará todo el ancho del modal */
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd; /* Línea separadora opcional */
+}
+
+/* Estilo del título dentro del modal */
+.modal-header p{
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* Botón de cerrar (X) */
+.close-button {
+  position: absolute;
+  top: 22px;
+  right: 20px;
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #dc3545;
+  transition: color 0.3s ease;
+
+  border: none;
+}
+
+.close-button:hover {
+  color: #c82333;
+}
+
+
+
+/* Capa de fondo para cerrar el modal al hacer clic fuera */
+.cerrar-modal {
+  width: 100%;
+  height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.modal-table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.modal-table th, .modal-table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.modal-table th {
+  background-color: #28a745;
+  color: white;
+}
+
+.modal-table tbody tr:nth-child(even) {
+  background-color: #f5f5f5;
+}
+
+.total-label {
+  text-align: right;
+  font-weight: bold;
+}
+
+.total-price {
+  font-weight: bold;
+}

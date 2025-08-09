@@ -1,0 +1,27 @@
+.footer {
+  background-color: #388f65; /* Verde */
+  color: white;
+  width: 100%;
+  padding: 10px 20px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.rights {
+  opacity: 80%;
+}
+  
+  /* Footer */
+  html, body {
+    height: 100%;
+  }
+  
+  body {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .footer {
+    margin-top: auto;
+  }
+  

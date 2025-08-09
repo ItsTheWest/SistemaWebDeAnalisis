@@ -1,0 +1,62 @@
+/* Estilos base */
+.container-prove {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-left:5% ;
+   
+  }
+  
+  a{
+    text-decoration: none;
+}
+  
+  .card-prove {
+    width:  90%;
+    height: 87%;
+    border-radius: 8px;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+  }
+  .card-prove:hover {
+    transform: scale(1.03);
+}
+  .card-prove h2 {
+    margin: 0 0 8px 0;
+  }
+  
+  .card-prove p {
+    margin: 0;
+    font-size: 20px;
+  }
+  
+ /* Colores con degradado */
+.green {
+  background: linear-gradient(to right, #3ca374, #80c497);
+}
+
+.blue {
+  background: linear-gradient(to right, #00a8e8, #4cc9f0);
+}
+
+.orange {
+  background: linear-gradient(to right, #f9a873, #fbbd94);
+}
+
+.yellow {
+  background: linear-gradient(to right, #f3cf56, #f7de8a);
+}
+
+.gray {
+  background: linear-gradient(to right, #7a7a7a, #a1a1a1);
+}
+
+.dark-gray {
+  background: linear-gradient(to right, #404040, #5a5a5a);
+}
+
+  

@@ -1,0 +1,130 @@
+body {
+    font-family: Arial, sans-serif;
+    margin-top: 5%;
+    padding: 0;
+    background-color: #f4f4f9;
+  }
+  
+  .titulo {
+    padding-top: 1%;
+    padding-left: 10%;
+    padding-bottom: 1%;
+    font-size: 22px;
+  }
+  
+  .container {
+    width: 75%;
+    margin-left: 15%;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    text-align: center;
+  }
+  
+  .search-bar {
+    margin-left: 34%;
+    display: flex;
+    border: 2px solid #ccc;
+    border-radius: 25px;
+    overflow: hidden;
+    background-color: #fff;
+    width: 30%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .search-bar input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    color: #333;
+  }
+  
+  .search-bar button {
+    background-color: #4CAF50;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .search-bar button:hover {
+    background-color: #55c959;
+  }
+  
+  .table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse; /* Unifica los bordes */
+    border: 1px solid #ddd; 
+  }
+  
+  /* Cambiar el color de las letras de las cabeceras */
+  
+  
+  .table th {
+     background-color: #4CAF50;
+  color: white;
+  padding: 12px;
+
+  }
+  .table td {
+    padding: 7px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+  }
+  
+  .table tbody tr:nth-child(even) {
+    background-color: #f0f0f0;
+  }
+
+  a {
+    color:black; /* Color de los enlaces dentro de la tabla */
+    text-decoration: none; /* Remover subrayado de los enlaces */
+  }
+  
+  /* Cambiar color de las filas al pasar el cursor */
+  .cambio:hover {
+    background-color: rgb(226, 226, 226);
+    cursor: pointer;
+  }
+  
+  
+  .boton-producto{
+    display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    font-size: 14px;
+    padding: 8px 12px;
+    border-radius: 6px;
+   font-weight: bold;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 300ms ease;
+    gap: 5px;
+  }
+  
+  .boton-producto:hover {
+    background-color: #28a745; 
+    /* Color de fondo al hacer hover */
+  }
+  
+  
+  .boton-producto i, 
+  .boton-producto p {
+    color: #28a745;
+    font-size: 15px;
+  }
+  .boton-producto:hover i,
+  .boton-producto:hover p {
+    color: white; /* Cambia el color del texto y el ícono para mejor contraste */
+  }
+  

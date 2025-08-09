@@ -1,0 +1,84 @@
+.profile-container {
+    position: absolute;
+    
+    right: 40px;
+    display: inline-block;
+}
+
+.profile-container p {
+    color: black;
+    margin-bottom: 15px;
+}
+
+.icon-noti-responsive{
+    position: relative;
+    display: flex;
+    align-items:left;
+    cursor: pointer;
+    color: white;
+    margin-right: 8%;
+    margin-left: auto;
+}
+.profile-icon {
+    
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: white;
+   
+}
+.popup {
+    position: absolute;
+    right: 0;
+    top: 39px;
+    width: 300px;
+    background: white;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    padding: 15px;
+    display: none;
+    text-align: center;
+}
+.popup.active {
+    display: block;
+}
+.popup .close-btn {
+    text-align: right;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+}
+.popup .profile-icon-img {
+    font-size: 70px;
+    color: #3fa542;
+    margin-bottom: 10px;
+}
+.logout-btn {
+    background: #3fa542;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 3px;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px; /* Espaciado entre icono y texto */
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.logout-btn i {
+    font-size: 18px;
+    color: white;
+}
+
+/* Efecto hover */
+.logout-btn:hover {
+      background-color:#1c8c55; 
+      color: white;
+}

@@ -1,0 +1,310 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    min-height: 100%;
+    margin-top: 1%;
+    background-color: #f0f3f7;
+}
+
+a {
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+h3 {
+    color: #999;
+}
+
+h4 {
+    text-align: center;
+    font-size: 60px;
+}
+
+.btn {
+    background: #3fa542;
+    color: white;
+    padding: 5px 10px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    color: #57c149;
+    background: white;
+    padding: 3px 8px;
+    border: 2px solid #57c149;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 15px 10px;
+    border-bottom: 2px solid #999;
+}
+
+table {
+    padding: 1%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+
+.container {
+    margin-left: 6%;
+    right: 0;
+    width: 94%;
+    height: 100%;
+}
+
+.container .header {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 9.1vh;
+    background: #388f65;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.container .content {
+    position: relative;
+    width: 100%;
+}
+
+.container .content .cards {
+    padding: 2% 1.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border-radius: 10px;
+}
+
+.container .content .cards .card {
+    width: 21%;
+    height: 150px;
+    background: white;
+    margin: 2% 1%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+
+.container .content .content-2 {
+    min-height: 60vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    border-radius: 10px;
+}
+
+.container .content .content-2 .recent-payments {
+    height: 50%;
+    width: 60%;
+    flex: 4;
+    background: white;
+    margin-left: 2%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+}
+
+.container .content .content-2 .new-students {
+    flex: 2;
+    margin: 0 25px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+}
+
+.imgs {
+    height: 450px;
+    width: 100%;
+}
+.boton-modal {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    gap: 5px;
+    padding: 5px;
+    cursor: pointer;
+    color: #fff;
+    text-align: center;
+    border-radius: 5px; /* Animación suave */
+    transition: background-color 0.3s ease
+}
+  
+.boton-modal:hover {
+    background-color: #28a745; 
+    /* Color de fondo al hacer hover */
+}
+
+.boton-modal i, 
+.boton-modal p {
+  color: #28a745;
+  font-size: 15px;
+}
+.boton-modal:hover i,
+.boton-modal:hover p {
+  color: white; /* Cambia el color del texto y el ícono para mejor contraste */
+}
+
+
+  /*:::Ventana Modal:::*/
+  #btn-modal {
+    display: none;
+  }
+  
+  .container-modal {
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(144, 148, 150, 0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+  }
+  
+  #btn-modal:checked ~ .container-modal {
+    display: flex;
+  }
+  
+  /* Mostrar modal cuando el checkbox está activado */
+  #btn-modal:checked ~ .container-modal {
+    display: flex;
+  }
+  
+  /* Contenido del modal */
+  .content-modal {
+    width: 90%;
+    max-width: 700px;
+    height: 70vh; /* Ajuste para que no ocupe toda la pantalla */
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    position: relative;
+    overflow-y: auto; /* Activa la barra de desplazamiento */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Personalizar barra de desplazamiento en navegadores webkit */
+  .content-modal::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  .content-modal::-webkit-scrollbar-thumb {
+    background: #9b9b9b;
+    border-radius: 4px;
+  }
+  
+  .content-modal::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+  
+  /* Botón de cerrar (X) */
+  /* Contenedor del título y la "X" */
+  .modal-header {
+    display: flex;
+    justify-content: space-between; /* Espaciado entre título y "X" */
+    align-items: center;
+    justify-content: center; /* Alinea verticalmente */
+    width: 100%; /* Ocupará todo el ancho del modal */
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd; /* Línea separadora opcional */
+  }
+  
+  /* Estilo del título dentro del modal */
+  .modal-header p{
+    font-size: 30px;
+    font-weight: bold;
+  }
+  
+  /* Botón de cerrar (X) */
+  .close-button {
+    position: absolute;
+    top: 22px;
+    right: 20px;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #dc3545;
+    transition: color 0.3s ease;
+  
+    border: none;
+  }
+  
+  .close-button:hover {
+    color: #c82333;
+  }
+  
+  
+  
+  /* Capa de fondo para cerrar el modal al hacer clic fuera */
+  .cerrar-modal {
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+  }
+  
+  .modal-table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    text-align: center;
+  }
+  
+  .modal-table th, .modal-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+  }
+  
+  .modal-table th {
+    background-color: #28a745;
+    color: white;
+    border-collapse: collapse;
+  }
+  
+  .modal-table tbody tr:nth-child(even) {
+    background-color: #f0f0f0;
+  }
+  
+  .total-label {
+    text-align: right;
+    font-weight: bold;
+  }
+  
+  .total-price {
+    font-weight: bold;
+  }

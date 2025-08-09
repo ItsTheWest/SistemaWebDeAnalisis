@@ -1,0 +1,151 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /*background-image: url('/public/img/main.png'); /* URL de tu imagen de fondo */
+    background-color: #cfffc1;
+    background-size: cover;
+    background-position: center;
+    color: #333;
+  }
+  
+  p {
+    font-size: 20px;
+}
+
+
+  .header {
+    background-color: rgba(212, 237, 218, 0.8); /* Fondo verde claro con transparencia */
+    padding: 4rem 2rem;
+    text-align: center;
+    color: #155724;
+  }
+
+  .main-content {
+    margin-left: 80px; /* Igual al ancho del menú lateral */
+    padding: 12px;
+    z-index: 1; /* Asegúrate de que sea menor que el z-index del menú */
+    position: relative; /* Asegúrate de que esté en 'relative' */
+}
+  
+  .header img {
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.3s ease; /* Transición para la animación */
+  }
+  
+  .header img:hover {
+    transform: scale(1.05); /* Efecto de escalar la imagen */
+  }
+  
+  .header h1 {
+    margin: 1rem 0 0 0;
+    font-size: 3rem;
+    letter-spacing: 2px;
+  }
+  
+  .header p {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+  }
+  
+  .section {
+    padding: 3rem 2rem;
+    text-align: center;
+    background-color: #fff;
+    margin: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .section-about {
+    margin-bottom: 3rem; /* Más espacio debajo de "Sobre Nosotros" */
+  }
+  
+  .footer {
+    background-color: #004d00; /* Verde oscuro */
+    color: #ffffff; /* Color de letra legible */
+    padding: 1rem;
+    text-align: center;
+  }
+  
+  
+
+  .chart-container {
+    width: 30%;
+    display: flex;  /* Utiliza flexbox para la disposición */
+    align-items: center;  /* Alinea los elementos verticalmente */
+    justify-content: space-between;  /* Da espacio entre los elementos */
+    margin: 2rem auto;
+  }
+  
+ 
+  .image-container {
+    width: 60%;
+    margin: 2rem auto;
+    text-align: center;
+  }
+  
+  .image-container img {
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.3s ease; /* Transición para la animación */
+  }
+  
+  .image-container img:hover {
+    transform: scale(1.05); /* Efecto de escalar la imagen */
+  }
+  
+  .locations {
+    width: 40%;
+    float: left;
+    text-align: left;
+    background-color: #e9f5e9; /* Fondo verde claro */
+    padding: 1rem;
+    margin-bottom: 2rem; /* Espacio adicional abajo */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .locations h3 {
+    margin-top: 0;
+  }
+  
+  .locations ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .locations li {
+    padding: 0.5rem 0;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+  
+  .map-container {
+    width: 55%;
+    height: 300px;
+    border-radius: 8px;
+    overflow: hidden;
+    float: right;
+  }
+  
+  .mission-container, .community-container {
+    width: 45%;
+    padding: 2rem;
+    margin: 1rem;
+    background-color: rgba(212, 237, 218, 0.8);
+    border-radius: 8px;
+    float: left;
+  }
+  
+  .clear {
+    clear: both;
+  }
+  
+  canvas {
+    width: 100% !important;  /* Aumenta el tamaño de la gráfica */
+    height: auto !important;
+  }
